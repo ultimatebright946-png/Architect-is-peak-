@@ -15,10 +15,12 @@ const M = require('./lib/media');
 const R = require('./lib/rpg');
 const reg = require('./lib/registry');
 const { num, rnd, between } = require('./lib/util');
-['general', 'media', 'social', 'admin', 'economy', 'quest', 'web', 'guide', 'meters', 'play', 'guild', 'roles', 'owner', 'staff', 'origin', 'battle2', 'extras2', 'creator2', 'war', 'screen', 'personal'].forEach(f => require('./commands/' + f));
+['general', 'media', 'social', 'admin', 'economy', 'quest', 'web', 'guide', 'meters', 'play', 'guild', 'roles', 'owner', 'staff', 'origin', 'battle2', 'extras2', 'creator2', 'war', 'personal'].forEach(f => require('./commands/' + f));
 // the old themed systems are removed; the Hunter universe replaces them
 require('./lib/legacy').apply();
 ['hunter', 'monarch', 'dungeon', 'extra', 'powers', 'music', 'gamble', 'loan', 'deck', 'market', 'mute'].forEach(f => require('./commands/' + f));
+// screen wraps the 'accept' command, so it must load after hunter (which registers 'accept')
+require('./commands/screen');
 
 const PREFIX = process.env.PREFIX || '.';
 const PORT = process.env.PORT || 3000;
@@ -79,6 +81,17 @@ async function handle(sock, msg) {
 
   const isGroup = jid.endsWith('@g.us');
   try { if (msg.key.participant && msg.key.participantAlt) db.link(msg.key.participant, msg.key.participantAlt); if (msg.key.participant && msg.key.participantPn) db.link(msg.key.participant, msg.key.participantPn); if (!isGroup && msg.key.remoteJidAlt) db.link(jid, msg.key.remoteJidAlt); } catch (e) {}
+  // WhatsApp sometimes sends only the hidden @lid id for a group member. If we have not linked it to a phone number yet,
+  // read the group's member list (it carries both ids) so the person keeps their existing account instead of getting a new one.
+  try {
+    const lid = msg.key.participant;
+    if (isGroup && !msg.key.fromMe && lid && lid.endsWith('@lid') && db.resolve(lid) === lid) {
+      const m = await require('./lib/groups').meta(sock, jid);
+      const hit = ((m && m.participants) || []).find(p => p.id === lid || p.lid === lid);
+      const pn = hit && [hit.phoneNumber, hit.jid, hit.id].find(x => x && x.endsWith('@s.whatsapp.net'));
+      if (pn) db.link(lid, pn);
+    }
+  } catch (e) {}
   const sids = [msg.key.participant, msg.key.participantAlt, msg.key.participantPn].filter(Boolean);
   let sender = msg.key.fromMe ? sock.user.id.split(':')[0] + '@s.whatsapp.net'
     : (isGroup ? (msg.key.participantAlt || msg.key.participantPn || msg.key.participant) : (jid.endsWith('@lid') && msg.key.remoteJidAlt ? msg.key.remoteJidAlt : jid));
