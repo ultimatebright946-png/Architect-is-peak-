@@ -1,0 +1,17 @@
+/* Spotify layout in a blue palette: black side rail, blue gradient header, pill buttons, rounded cards, bottom player. */
+:root{--bg:#050a1f;--panel:#0a1433;--card:#0c1838;--line:#1d2f66;--line2:#2b4a9e;--text:#f1f6ff;--muted:#9fb3e0;--em:#2f8cff;--sys:#2f8cff;--vio:#5aa9ff;--accent:#2f8cff;--accent-hi:#5aa9ff;--display:'Chakra Petch',system-ui,sans-serif;--body:'Sora',system-ui,sans-serif}
+html,body{background:var(--bg);color:var(--text)}
+body{background:linear-gradient(180deg,#1b3f8f 0%,#050a1f 40%,#050a1f 100%) fixed}
+a{color:var(--em)}
+.side{background:#000a1a;border-right:1px solid #0d1a3d}
+.brand .logo{background:var(--accent)}
+.side nav a{border-radius:6px}
+.side nav a:hover,.side nav a.active{background:#12256b;color:#fff}
+.btn{border-radius:500px;font-weight:700}
+.btn:not(.quiet):not(.danger){background:var(--accent);color:#fff;border-color:transparent}
+.btn:not(.quiet):not(.danger):hover{background:var(--accent-hi)}
+.section,.card{background:var(--card);border-radius:8px}
+.section:hover{background:#12214d}
+.tag{background:#12256b;border-radius:500px}
+.miniplayer{background:#0a1433;border-top:1px solid var(--line)}
+.tabbar{background:#000a1a}

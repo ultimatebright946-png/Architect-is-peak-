@@ -1,0 +1,630 @@
+╭━━★彡 𝙴𝙼𝙸𝙻𝙸𝙰 𝚇 𝙰𝚁𝙲𝙷𝙸𝚃𝙴𝙲𝚃 彡★━━╮
+┃ 𖤓 Prefix: .
+┃ 𖤓 Name: Emilia
+┃ 𖤓 Creator: Riz
+┃ 𖤓 Owner: Benjamin
+┃ 𖤓 Status: {status}
+┃ 𖤓 Version: {version}
+┃ 𖤓 Mode: {mode}
+┃ 𖤓 Total Commands: {total}
+╰━━━━━━━━━━━━━╯
+
+ꕥ .support for support ticket
+ꕥ .community for official groups
+ꕥ .addbot for adding in your group
+ꕥ {website}
+
+╭━━★彡 🌑 sᴛᴀᴛᴜs ᴡɪɴᴅᴏᴡ 彡★━━╮
+┃ 🧬 ʀᴀᴄᴇ: {race}
+┃ 🌌 ᴄʟᴀss: {class}
+┃ 🛤️ ᴘᴀᴛʜᴡᴀʏ: {pathway}
+┃ 🔥 ᴀғғɪɴɪᴛʏ: {affinity}
+┃ 👊 sᴛᴀɴᴅ: {stand}
+┃ 🐾 ᴘᴀʀᴛɴᴇʀ: {pokemon}
+┃ 👑 ᴛɪᴛʟᴇ: {title}
+┃ 🎖️ ʀᴀɴᴋ: {rank}   🏅 ʟᴠ {level}
+┃ ❤️ {hp}   🔵 {mp}
+┃ ✨ {xp}/{xpnext} {bar}
+┃ 🪙 {gold}   🌍 {zone}
+╰━━━━━━━━━━━━━╯
+
+╭━━★彡 🜏 ɢᴇɴᴇʀᴀʟ 彡★━━╮
+┃ 𖤓 .menu
+┃ 𖤓 .help
+┃ 𖤓 .guide
+┃ 𖤓 .support
+┃ 𖤓 .afk
+┃ 𖤓 .ping
+┃ 𖤓 .exp
+┃ 𖤓 .rank
+┃ 𖤓 .top
+┃ 𖤓 .alive
+┃ 𖤓 .uptime
+┃ 𖤓 .owner
+┃ 𖤓 .community
+┃ 𖤓 .calc
+┃ 𖤓 .weather
+┃ 𖤓 .speak
+┃ 𖤓 .tts
+┃ 𖤓 .dice
+┃ 𖤓 .flip
+┃ 𖤓 .roll
+┃ 𖤓 .8ball
+┃ 𖤓 .joke
+┃ 𖤓 .fact
+┃ 𖤓 .quote
+╰━━━━━━━━━━━━━╯
+
+╭━━★彡 🌑 ʜᴜɴᴛᴇʀ ᴘʀᴏғɪʟᴇ 彡★━━╮
+┃ 𖤓 .hunter
+┃ 𖤓 .race
+┃ 𖤓 .class
+┃ 𖤓 .classes
+┃ 𖤓 .skills
+┃ 𖤓 .upgradeskill
+┃ 𖤓 .mana
+┃ 𖤓 .hunterboard
+╰━━━━━━━━━━━━━╯
+
+╭━━★彡 ⚔️ ɪɴᴛᴇʀᴀᴄᴛɪᴠᴇ ʙᴀᴛᴛʟᴇ 彡★━━╮
+┃ 𖤓 .fight
+┃ 𖤓 .survival
+┃ 𖤓 .pvp
+┃ 𖤓 .accept
+┃ 𖤓 .decline
+┃ 𖤓 .fightstatus
+┃ 𖤓 .punch
+┃ 𖤓 .kick
+┃ 𖤓 .slash
+┃ 𖤓 .parry
+┃ 𖤓 .dodge
+┃ 𖤓 .jump
+┃ 𖤓 .block
+┃ 𖤓 .counter
+┃ 𖤓 .charge
+┃ 𖤓 .skill
+┃ 𖤓 .ultimate
+┃ 𖤓 .retreat
+┃ 𖤓 .finish
+╰━━━━━━━━━━━━━╯
+
+╭━━★彡 🧬 ᴏʀɪɢɪɴ 彡★━━╮
+┃ 𖤓 .races
+┃ 𖤓 .pathway
+┃ 𖤓 .pathways
+┃ 𖤓 .affinity
+┃ 𖤓 .bonds
+┃ 𖤓 .titles
+┃ 𖤓 .myskills
+┃ 𖤓 .forgeskill
+┃ 𖤓 .myskill
+┃ 𖤓 .chooseclass
+┃ 𖤓 .choosepokemon
+╰━━━━━━━━━━━━━╯
+
+╭━━★彡 👊 sᴛᴀɴᴅs 彡★━━╮
+┃ 𖤓 .mystand
+┃ 𖤓 .standawaken
+┃ 𖤓 .standcreate
+┃ 𖤓 .standinfo
+┃ 𖤓 .s1
+┃ 𖤓 .s2
+┃ 𖤓 .s3
+┃ 𖤓 .s4
+╰━━━━━━━━━━━━━╯
+
+╭━━★彡 🐾 ᴘᴏᴋᴇᴍᴏɴ 彡★━━╮
+┃ 𖤓 .catch
+┃ 𖤓 .pokemon
+┃ 𖤓 .party
+┃ 𖤓 .switch <1-6>
+┃ 𖤓 .pc1
+┃ 𖤓 .pc2
+┃ 𖤓 .pc3
+┃ 𖤓 .pc4
+╰━━━━━━━━━━━━━╯
+
+╭━━★彡 🚩 ᴡᴀʀ ᴄᴏᴍᴍᴀɴᴅ 彡★━━╮
+┃ 𖤓 .divisions
+┃ 𖤓 .dcreate
+┃ 𖤓 .dassign
+┃ 𖤓 .dmerge
+┃ 𖤓 .dsplit
+┃ 𖤓 .drename
+┣━ ꕥ *ᴏʀᴅᴇʀs: .d1 <order>*
+┃ 𖤓 forward
+┃ 𖤓 retreat
+┃ 𖤓 siege
+┃ 𖤓 attack
+┃ 𖤓 defend
+┃ 𖤓 hold
+┃ 𖤓 flank
+┃ 𖤓 ambush
+┃ 𖤓 charge
+┃ 𖤓 scout
+┃ 𖤓 encircle
+┃ 𖤓 rally
+┃ 𖤓 heal
+┃ 𖤓 regroup
+┃ 𖤓 volley
+┃ 𖤓 fortify
+┃ 𖤓 pursue
+┃ 𖤓 support <d#>
+╰━━━━━━━━━━━━━╯
+
+╭━━★彡 🌀 ɢᴀᴛᴇs, ᴍɪɴᴇʀᴀʟs, ᴡᴇᴀᴘᴏɴs 彡★━━╮
+┃ 𖤓 .dungeons
+┃ 𖤓 .dungeon
+┃ 𖤓 .gates
+┃ 𖤓 .enter
+┃ 𖤓 .raid
+┃ 𖤓 .buydungeon
+┃ 𖤓 .minerals
+┃ 𖤓 .sell
+┃ 𖤓 .forge
+┃ 𖤓 .craft
+┃ 𖤓 .weapons
+┃ 𖤓 .equipweapon
+┃ 𖤓 .sellweapon
+┃ 𖤓 .buyweapon
+┃ 𖤓 .refuseweapon
+┃ 𖤓 .stats
+┃ 𖤓 .statuswindow
+┃ 𖤓 .window
+┃ 𖤓 .allocate
+╰━━━━━━━━━━━━━╯
+
+╭━━★彡 🏛️ ᴄᴏᴜɴᴛʀɪᴇs & ᴇᴠᴇɴᴛs 彡★━━╮
+┃ 𖤓 .association
+┃ 𖤓 .nationalboard
+┃ 𖤓 .greatest
+┃ 𖤓 .setcountry
+┃ 𖤓 .wat
+┃ 𖤓 .awakening
+┃ 𖤓 .awaken
+┃ 𖤓 .extract
+┃ 𖤓 .army
+╰━━━━━━━━━━━━━╯
+
+╭━━★彡 🎶 ǫᴜᴇᴜᴇ & ᴠᴏʟᴜᴍᴇ 彡★━━╮
+┃ 𖤓 .queue
+┃ 𖤓 .next
+┃ 𖤓 .skip
+┃ 𖤓 .nowplaying
+┃ 𖤓 .clearqueue
+┃ 𖤓 .removequeue
+┃ 𖤓 .shuffle
+┃ 𖤓 .pause
+┃ 𖤓 .resume
+┃ 𖤓 .volume
+╰━━━━━━━━━━━━━╯
+
+╭━━★彡 🜲 ᴍᴏɴᴀʀᴄʜ sᴋɪʟʟs 彡★━━╮
+┃ 𖤓 .monarchskills
+┣━ ꕥ *ʙᴇᴀsᴛ ᴍᴏɴᴀʀᴄʜ*
+┃ 𖤓 .beastroar
+┃ 𖤓 .feralroar
+┃ 𖤓 .fangstorm
+┃ 𖤓 .primalregeneration
+┃ 𖤓 .primalrampage
+┃ 𖤓 .beastdomain
+┃ 𖤓 .apexpredator
+┣━ ꕥ *ɪɴsᴇᴄᴛ ᴍᴏɴᴀʀᴄʜ*
+┃ 𖤓 .swarmcall
+┃ 𖤓 .venomswarm
+┃ 𖤓 .carapace
+┃ 𖤓 .hivemind
+┃ 𖤓 .swarmofathousandwings
+┃ 𖤓 .hivedomain
+┃ 𖤓 .endlessswarm
+┣━ ꕥ *ғʀᴏsᴛ ᴍᴏɴᴀʀᴄʜ*
+┃ 𖤓 .frostbind
+┃ 𖤓 .absolutezero
+┃ 𖤓 .glacierspear
+┃ 𖤓 .frozendomain
+┃ 𖤓 .frozenhearteternal
+┃ 𖤓 .winterdomain
+┃ 𖤓 .iceageend
+┣━ ꕥ *ᴘʟᴀɢᴜᴇ ᴍᴏɴᴀʀᴄʜ*
+┃ 𖤓 .plaguetouch
+┃ 𖤓 .blightcloud
+┃ 𖤓 .rottouch
+┃ 𖤓 .pestilence
+┃ 𖤓 .blackplaguebloom
+┃ 𖤓 .plaguedomain
+┃ 𖤓 .greatpandemic
+┣━ ꕥ *ɪʀᴏɴ ʙᴏᴅʏ ᴍᴏɴᴀʀᴄʜ*
+┃ 𖤓 .ironwill
+┃ 𖤓 .adamantskin
+┃ 𖤓 .titanfist
+┃ 𖤓 .unbreakable
+┃ 𖤓 .fortressofironwill
+┃ 𖤓 .irondomain
+┃ 𖤓 .immortaltitan
+┣━ ꕥ *ᴛʀᴀɴsғɪɢᴜʀᴀᴛɪᴏɴ ᴍᴏɴᴀʀᴄʜ*
+┃ 𖤓 .transfigure
+┃ 𖤓 .shapeshift
+┃ 𖤓 .mimicstrike
+┃ 𖤓 .falsefaces
+┃ 𖤓 .thousandfaces
+┃ 𖤓 .mirrordomain
+┃ 𖤓 .perfectmimic
+┣━ ꕥ *ᴡʜɪᴛᴇ ғʟᴀᴍᴇs ᴍᴏɴᴀʀᴄʜ*
+┃ 𖤓 .whiteflame
+┃ 𖤓 .paleinferno
+┃ 𖤓 .flamelash
+┃ 𖤓 .ashstorm
+┃ 𖤓 .whiteflamecataclysm
+┃ 𖤓 .flamedomain
+┃ 𖤓 .solarpyre
+┣━ ꕥ *ᴅʀᴀɢᴏɴ ᴍᴏɴᴀʀᴄʜ*
+┃ 𖤓 .dragonfear
+┃ 𖤓 .annihilationbreath
+┃ 𖤓 .wingstorm
+┃ 𖤓 .dragonemperorswrath
+┃ 𖤓 .dragondomain
+┃ 𖤓 .worldburner
+┣━ ꕥ *sʜᴀᴅᴏᴡ ᴍᴏɴᴀʀᴄʜ*
+┃ 𖤓 .arise
+┃ 𖤓 .shadowextraction
+┃ 𖤓 .domainofthemonarch
+┃ 𖤓 .sovereignsrule
+┃ 𖤓 .shadowdomain
+┃ 𖤓 .armyofeternity
+┣━ ꕥ *ᴄʜᴀᴏs ᴍᴏɴᴀʀᴄʜ*
+┃ 𖤓 .chaosbolt
+┃ 𖤓 .entropyfield
+┃ 𖤓 .madnessroar
+┃ 𖤓 .discordclone
+┃ 𖤓 .primordialchaos
+┃ 𖤓 .chaosdomain
+┃ 𖤓 .pandemonium
+┃ 𖤓 .worldunravel
+╰━━━━━━━━━━━━━╯
+
+╭━━★彡 🜚 ʀᴜʟᴇʀ sᴋɪʟʟs 彡★━━╮
+┃ 𖤓 .rulerskills
+┣━ ꕥ *ʀᴜʟᴇʀ ᴏғ ᴅᴇᴀᴛʜ*
+┃ 𖤓 .deathgrip
+┃ 𖤓 .reapertouch
+┃ 𖤓 .gravecall
+┃ 𖤓 .lastbreath
+┃ 𖤓 .reapersfinalhour
+┃ 𖤓 .underworlddomain
+┃ 𖤓 .deathsdecree
+┣━ ꕥ *ʀᴜʟᴇʀ ᴏғ ʟɪɢʜᴛ*
+┃ 𖤓 .radiance
+┃ 𖤓 .holyradiance
+┃ 𖤓 .sunlance
+┃ 𖤓 .mendinglight
+┃ 𖤓 .rainofthephantomlight
+┃ 𖤓 .lightdomain
+┃ 𖤓 .heavensjudgment
+┣━ ꕥ *ʀᴜʟᴇʀ ᴏғ ʜᴀʀᴠᴇsᴛ*
+┃ 𖤓 .bountyharvest
+┃ 𖤓 .bountifulreap
+┃ 𖤓 .thornfield
+┃ 𖤓 .richsoil
+┃ 𖤓 .harvestofruin
+┃ 𖤓 .harvestdomain
+┃ 𖤓 .worldreap
+┣━ ꕥ *ʀᴜʟᴇʀ ᴏғ ᴛɪᴍᴇ*
+┃ 𖤓 .timestop
+┃ 𖤓 .rewind
+┃ 𖤓 .haste
+┃ 𖤓 .chronoscollapse
+┃ 𖤓 .timedomain
+┃ 𖤓 .endofalltime
+┣━ ꕥ *ʀᴜʟᴇʀ ᴏғ ɢʀᴀᴠɪᴛʏ*
+┃ 𖤓 .gravitycrush
+┃ 𖤓 .gravitywell
+┃ 𖤓 .crushingweight
+┃ 𖤓 .weightless
+┃ 𖤓 .singularitycrush
+┃ 𖤓 .gravitydomain
+┃ 𖤓 .eventhorizon
+┣━ ꕥ *ʀᴜʟᴇʀ ᴏғ ᴅʀᴇᴀᴍs*
+┃ 𖤓 .dreamveil
+┃ 𖤓 .nightmare
+┃ 𖤓 .lullaby
+┃ 𖤓 .eternalnightmare
+┃ 𖤓 .dreamdomain
+┃ 𖤓 .neverwake
+┣━ ꕥ *ʀᴜʟᴇʀ ᴏғ ᴛɪᴅᴇs*
+┃ 𖤓 .tidecall
+┃ 𖤓 .tidalwave
+┃ 𖤓 .healingspring
+┃ 𖤓 .undertow
+┃ 𖤓 .tsunamiofthedeep
+┃ 𖤓 .oceandomain
+┃ 𖤓 .greatdeluge
+┣━ ꕥ *ʀᴜʟᴇʀ ᴏғ ᴛʜᴜɴᴅᴇʀ*
+┃ 𖤓 .thunderfall
+┃ 𖤓 .chainstorm
+┃ 𖤓 .staticfield
+┃ 𖤓 .heavensthunderfall
+┃ 𖤓 .stormdomain
+┃ 𖤓 .godthunder
+┣━ ꕥ *ʀᴜʟᴇʀ ᴏғ sᴛɪʟʟɴᴇss*
+┃ 𖤓 .hush
+┃ 𖤓 .voidstep
+┃ 𖤓 .mute
+┃ 𖤓 .absolutesilence
+┃ 𖤓 .silencedomain
+┃ 𖤓 .thefinalhush
+┣━ ꕥ *ʀᴜʟᴇʀ ᴏғ ʀᴇᴀʟɪᴛʏ*
+┃ 𖤓 .realitywarp
+┃ 𖤓 .falsetruth
+┃ 𖤓 .mirrorworld
+┃ 𖤓 .rewritefate
+┃ 𖤓 .genesisdecree
+┃ 𖤓 .realitydomain
+┃ 𖤓 .erasure
+┃ 𖤓 .newgenesis
+╰━━━━━━━━━━━━━╯
+
+╭━━★彡 👁️ ᴘᴏᴡᴇʀs ᴀɴᴅ ǫᴜᴇsᴛs 彡★━━╮
+┃ 𖤓 .powers
+┃ 𖤓 .power
+┃ 𖤓 .dailyquest
+┃ 𖤓 .lore
+┃ 𖤓 .armywar
+┃ 𖤓 .version
+╰━━━━━━━━━━━━━╯
+
+╭━━★彡 🜲 ᴛʜᴇ ᴀʀᴄʜɪᴛᴇᴄᴛ 彡★━━╮
+┃ 𖤓 .architect
+┃ 𖤓 .system
+┃ 𖤓 .systemstatus
+┃ 𖤓 .edit
+╰━━━━━━━━━━━━━╯
+
+╭━━★彡 🌀 ǫᴜᴇsᴛs & ɢᴀᴛᴇs 彡★━━╮
+┃ 𖤓 .quests
+┃ 𖤓 .accept
+┃ 𖤓 .abandon
+┃ 𖤓 .explore
+┃ 𖤓 .boss
+┃ 𖤓 .rest
+┃ 𖤓 .map
+┃ 𖤓 .travel
+┃ 𖤓 .gear
+┃ 𖤓 .artifacts
+┃ 𖤓 .slots
+┃ 𖤓 .equip
+┃ 𖤓 .unequip
+╰━━━━━━━━━━━━━╯
+
+╭━━★彡 🪙 ᴇᴄᴏɴᴏᴍʏ 彡★━━╮
+┃ 𖤓 .register
+┃ 𖤓 .profile
+┃ 𖤓 .website
+┃ 𖤓 .balance
+┃ 𖤓 .bank
+┃ 𖤓 .deposit
+┃ 𖤓 .withdraw
+┃ 𖤓 .transactions
+┃ 𖤓 .daily
+┃ 𖤓 .work
+┃ 𖤓 .rob
+┃ 𖤓 .mine
+┃ 𖤓 .miners
+┃ 𖤓 .collect
+┃ 𖤓 .shop
+┃ 𖤓 .buy
+┃ 𖤓 .inventory
+┃ 𖤓 .use
+┃ 𖤓 .give
+┃ 𖤓 .pay
+┃ 𖤓 .loan
+┃ 𖤓 .loan request <amount> <card index>
+┃ 𖤓 .loan cards
+┃ 𖤓 .loan repay
+┃ 𖤓 .loan status
+╰━━━━━━━━━━━━━╯
+
+╭━━★彡 🔗 ᴡᴇʙsɪᴛᴇ & ᴀᴄᴄᴏᴜɴᴛs 彡★━━╮
+┃ 𖤓 .2fa
+┃ 𖤓 .code
+╰━━━━━━━━━━━━━╯
+
+╭━━★彡 🏰 ɢᴜɪʟᴅs 彡★━━╮
+┃ 𖤓 .guild
+┃ 𖤓 .guilds
+┃ 𖤓 .createguild
+┃ 𖤓 .joinguild
+┃ 𖤓 .leaveguild
+┃ 𖤓 .guildinfo
+┃ 𖤓 .guildmembers
+┃ 𖤓 .guilddonate
+┃ 𖤓 .guildbank
+┃ 𖤓 .guilddeposit
+┃ 𖤓 .guildwithdraw
+┃ 𖤓 .guildkick
+┃ 𖤓 .guildtop
+┃ 𖤓 .guildwar
+┃ 𖤓 .guildwars
+╰━━━━━━━━━━━━━╯
+
+╭━━★彡 🎰 ɢᴀᴍʙʟɪɴɢ 彡★━━╮
+┃ 𖤓 .gamblegc
+┃ 𖤓 .gcid
+┃ 𖤓 .slots
+┃ 𖤓 .coinflip
+┃ 𖤓 .gdice
+┃ 𖤓 .roulette
+┃ 𖤓 .wheel
+┃ 𖤓 .crash
+┃ 𖤓 .horserace
+┃ 𖤓 .scratch
+┃ 𖤓 .blackjack
+┃ 𖤓 .hit
+┃ 𖤓 .stand
+┃ 𖤓 .double
+┃ 𖤓 .highlow
+┃ 𖤓 .higher
+┃ 𖤓 .lower
+┃ 𖤓 .cashout
+┃ 𖤓 .poker
+┃ 𖤓 .hold
+┃ 𖤓 .lottery
+╰━━━━━━━━━━━━━╯
+
+╭━━★彡 🃏 ᴄᴀʀᴅs 彡★━━╮
+┃ 𖤓 .cards
+┃ 𖤓 .carddaily
+┃ 𖤓 .cardpack
+┃ 𖤓 .claim
+┃ 𖤓 .cardinfo
+┃ 𖤓 .sellcard
+┃ 𖤓 .givecard
+┃ 𖤓 .cardtop
+╰━━━━━━━━━━━━━╯
+
+╭━━★彡 ⚜️ ʀᴀɴᴋs & ᴍᴏᴅᴇʀᴀᴛɪᴏɴ 彡★━━╮
+┃ 𖤓 .hierarchy
+┃ 𖤓 .throne
+┃ 𖤓 .setqueen
+┃ 𖤓 .removequeen
+┃ 𖤓 .title
+┃ 𖤓 .exile
+┃ 𖤓 .pardon
+┃ 𖤓 .warnplayer
+┃ 𖤓 .warnings
+┃ 𖤓 .broadcast
+┃ 𖤓 .modlist
+┃ 𖤓 .revive
+┃ 𖤓 .fallen
+╰━━━━━━━━━━━━━╯
+
+╭━━★彡 🔮 ᴀɪ 彡★━━╮
+┃ 𖤓 .ai
+┃ 𖤓 .chat
+┃ 𖤓 .ask
+╰━━━━━━━━━━━━━╯
+
+╭━━★彡 🛡️ ᴀᴅᴍɪɴ 彡★━━╮
+┃ 𖤓 .tagall
+┃ 𖤓 .everyone
+┃ 𖤓 .registerall
+┃ 𖤓 .hidetag
+┃ 𖤓 .infogc
+┃ 𖤓 .link
+┃ 𖤓 .invite
+┃ 𖤓 .out
+┃ 𖤓 .open
+┃ 𖤓 .close
+┃ 𖤓 .kick
+┃ 𖤓 .promote
+┃ 𖤓 .demote
+┃ 𖤓 .add
+┃ 𖤓 .mute
+┃ 𖤓 .unmute
+┃ 𖤓 .warn
+┃ 𖤓 .antilink
+┃ 𖤓 .welcome
+┃ 𖤓 .setwelcome
+╰━━━━━━━━━━━━━╯
+
+╭━━★彡 🎭 ᴍᴇᴅɪᴀ 彡★━━╮
+┃ 𖤓 .play
+┃ 𖤓 .song
+┃ 𖤓 .ytmp3
+┃ 𖤓 .ytmp4
+┃ 𖤓 .video
+┃ 𖤓 .tiktok
+┃ 𖤓 .sticker
+┃ 𖤓 .toimage
+┃ 𖤓 .tomp3
+┃ 𖤓 .vv
+┃ 𖤓 .image
+┃ 𖤓 .pinterest
+┃ 𖤓 .pfp
+┃ 𖤓 .character
+╰━━━━━━━━━━━━━╯
+
+╭━━★彡 🔥 ғᴜɴ 彡★━━╮
+┃ 𖤓 .kill
+┃ 𖤓 .shoot
+┃ 𖤓 .ship
+┃ 𖤓 .slap
+┃ 𖤓 .hug
+┃ 𖤓 .kiss
+┃ 𖤓 .pat
+┃ 𖤓 .cuddle
+┃ 𖤓 .poke
+┃ 𖤓 .bite
+┃ 𖤓 .bonk
+┃ 𖤓 .yeet
+┃ 𖤓 .highfive
+┃ 𖤓 .handhold
+┃ 𖤓 .tickle
+┃ 𖤓 .feed
+┃ 𖤓 .wave
+╰━━━━━━━━━━━━━╯
+
+╭━━★彡 🏟️ ɢᴀᴍᴇs 彡★━━╮
+┃ 𖤓 .duel
+┃ 𖤓 .minigame
+┃ 𖤓 .dice
+┃ 𖤓 .flip
+╰━━━━━━━━━━━━━╯
+
+╭━━★彡 💭 ᴍᴇᴛᴇʀs 彡★━━╮
+┃ 𖤓 .gay
+┃ 𖤓 .les
+┃ 𖤓 .goon
+┃ 𖤓 .simp
+┃ 𖤓 .delulu
+┃ 𖤓 .downbad
+┃ 𖤓 .sigma
+┃ 𖤓 .alpha
+┃ 𖤓 .beta
+┃ 𖤓 .npc
+┃ 𖤓 .baddie
+┃ 𖤓 .cute
+┃ 𖤓 .smart
+┃ 𖤓 .dumb
+┃ 𖤓 .lucky
+┃ 𖤓 .unlucky
+┃ 𖤓 .aura
+┃ 𖤓 .rizz
+╰━━━━━━━━━━━━━╯
+
+╭━━★彡 🐎 ᴄʜᴀʀᴀᴄᴛᴇʀs 彡★━━╮
+┃ 𖤓 .char
+┃ 𖤓 .talk
+╰━━━━━━━━━━━━━╯
+
+╭━━★彡 📦 ᴏᴛʜᴇʀ ᴄᴏᴍᴍᴀɴᴅs 彡★━━╮
+┃ 𖤓 .waifu
+┃ 𖤓 .neko
+┃ 𖤓 .gender
+┃ 𖤓 .settitle
+┃ 𖤓 .spawncard
+┃ 𖤓 .addcurrency
+┃ 𖤓 .addgold
+┃ 𖤓 .addmoney
+╰━━━━━━━━━━━━━╯
+
+╭━━★彡 ⚔️ ᴠs & ᴄᴄ 彡★━━╮
+┃ 𖤓 .cc
+┃ 𖤓 .vs
+┃ 𖤓 .powerscale
+┃ 𖤓 .battlecard
+╰━━━━━━━━━━━━━╯
+
+╭━━★彡 🏆 ᴀᴄʜɪᴇᴠᴇᴍᴇɴᴛs 彡★━━╮
+┃ 𖤓 .achievements
+┃ 𖤓 .achievement <name>
+┃ 𖤓 .badges
+┃ 𖤓 .equipbadge
+╰━━━━━━━━━━━━━╯
+
+╭━━★彡 📖 ɢᴜɪᴅᴇ 彡★━━╮
+┃ 𖤓 .guide
+┃ 𖤓 .help <command>
+╰━━━━━━━━━━━━━╯
+
+⚡ *ᴘᴏᴡᴇʀᴇᴅ ʙʏ ᴛʜᴇ ᴀʀᴄʜɪᴛᴇᴄᴛ* · sᴏʟᴏ ʟᴇᴠᴇʟɪɴɢ
+_「 ᴀʀɪsᴇ. 」_

@@ -1,0 +1,6 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Register | The Architect</title><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@500;700&family=Sora:wght@400;600&display=swap"><link rel="stylesheet" href="/welcome.css"></head>
+<body class="auth-page" data-page="register"><main class="window"><h1>Register</h1>
+<form id="main"><label>WhatsApp number with country code<input name="number" type="tel" autocomplete="tel" required></label><label>Username<input name="username" type="text" autocomplete="username" required></label><label>Password<input name="password" type="password" autocomplete="new-password" required></label><button>Send my code</button></form>
+<form id="code" hidden><label>Code the bot sent you on WhatsApp<input name="code" inputmode="numeric" autocomplete="one-time-code" required></label><button>Confirm code</button></form>
+<p id="msg" role="alert"></p><p>Already registered? <a href="/login.html">Log in</a></p></main><script src="/account.js"></script></body></html>
