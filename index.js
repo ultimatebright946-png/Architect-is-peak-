@@ -18,7 +18,7 @@ const { num, rnd, between } = require('./lib/util');
 ['general', 'media', 'social', 'admin', 'economy', 'quest', 'web', 'guide', 'meters', 'play', 'guild', 'roles', 'owner', 'staff', 'origin', 'battle2', 'extras2', 'creator2', 'war', 'screen', 'personal'].forEach(f => require('./commands/' + f));
 // the old themed systems are removed; the Hunter universe replaces them
 require('./lib/legacy').apply();
-['hunter', 'monarch', 'dungeon', 'extra', 'powers', 'music', 'gamble', 'loan', 'deck', 'market'].forEach(f => require('./commands/' + f));
+['hunter', 'monarch', 'dungeon', 'extra', 'powers', 'music', 'gamble', 'loan', 'deck', 'market', 'mute'].forEach(f => require('./commands/' + f));
 
 const PREFIX = process.env.PREFIX || '.';
 const PORT = process.env.PORT || 3000;
@@ -57,7 +57,7 @@ function getConv() {
   if (CONV) return CONV;
   const sleep = ms => new Promise(r => setTimeout(r, ms));
   CONV = require('./lib/conversation').create({
-    info: ev => (ev && ev.who) || '', isOn: jid => ARCH.cfg(jid).on, locked: () => !!(db.data.world && db.data.world.locked),
+    info: ev => (ev && ev.who) || '', isOn: jid => { const a = ARCH.cfg(jid); return a.on && !(a.mutedUntil > Date.now()); }, locked: () => !!(db.data.world && db.data.world.locked),
     fallback: ev => ARCH.respond({ text: ev.text, jid: ev.chatId, isGroup: ev.kind === 'group', isOwner: ev.isOwner, u: ev.u, addressed: true }),
     send: {
       async say(jid, text, quoted, more) { const sock = STATE.sock; if (!sock) return; try { await sock.sendPresenceUpdate('composing', jid); } catch (e) {} await sleep(Math.min(3500, 500 + text.length * 35) + (more ? 400 : 0)); try { await sock.sendPresenceUpdate('paused', jid); } catch (e) {} const r = await sock.sendMessage(jid, { text }, quoted ? { quoted } : {}).catch(e => { console.log('ARCHITECT SEND FAIL', e.message); return null; }); rec(jid, r); },
