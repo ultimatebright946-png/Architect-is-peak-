@@ -41,9 +41,9 @@ test('all hunter commands are registered and old systems are gone', () => {
   ['grimoire', 'academy', 'duelwh', 'animedna', 'card', 'power', 'sm'].forEach(n => assert.ok(!reg.has(n), n + ' removed'));
 });
 
-test('monarchs: 20 seats cap, setmonarch/setruler, staff off leaderboards, possession boost', () => {
+test('monarchs: 22 seats cap, setmonarch/setruler, staff off leaderboards, possession boost', () => {
   const MON = require('../lib/monarchs'), RM = require('../lib/realm'), dbm = require('../lib/db');
-  assert.equal(MON.SEATS.length, 20);
+  assert.equal(MON.SEATS.length, 22);
   const a = dbm.getUser('2349000000001@s.whatsapp.net', 'Mon'), b = dbm.getUser('2349000000002@s.whatsapp.net', 'Vic'); a.registered = b.registered = true;
   const r = MON.appoint(a, 'shadow', 'monarch'); assert.ok(r.ok, JSON.stringify(r)); assert.ok(RM.staff(a));
   assert.ok(!dbm.ranked().some(u => u.id === a.id), 'staff hidden from the leaderboard');

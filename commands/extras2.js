@@ -55,7 +55,7 @@ for (let n = 1; n <= 9; n++) reg.add('d' + n, 'WAR', c => {
 reg.add('races', 'ORIGIN', c => c.reply('🧬 *RACES*\n' + Races.LIST.map(r => r.icon + ' ' + r.name).join('\n')));
 reg.add('titles', 'ORIGIN', c => c.reply('👑 Your title: ' + (c.u.title || '—')));
 reg.add('bonds', 'ORIGIN', c => { const g = G.mine(c.u); return c.reply('🤝 *BONDS*\nGuild: ' + ((g && g.name) || '—') + '\nPokemon: ' + (party(c.u).join(', ') || '—')); });
-const STYLE = { Fool: 'Gambit', Chaos: 'Surge', Light: 'Halo', Darkness: 'Veil', Death: 'Scythe', Life: 'Bloom', War: 'Onslaught', Time: 'Loop', Space: 'Rift', Fate: 'Thread', Knowledge: 'Insight', Storm: 'Tempest', Flame: 'Pyre', Void: 'Null', Order: 'Decree' };
+const STYLE = { Fool: 'Gambit', Chaos: 'Surge', Light: 'Halo', Darkness: 'Veil', Death: 'Scythe', Life: 'Bloom', War: 'Onslaught', Time: 'Loop', Space: 'Rift', Fate: 'Thread', Destiny: 'Ledger', Knowledge: 'Insight', Storm: 'Tempest', Flame: 'Pyre', Void: 'Null', Order: 'Decree' };
 reg.add('forgeskill', 'ORIGIN', c => {
   const u = c.u, aff = H.of(u).affinity; if (!u.pathway) return c.reply('Choose a pathway first: ' + P + 'pathways');
   if (u.forged && u.forged.lvl > u.level - 10) return c.reply('Your skill: *' + u.forged.name + '*. Reforge at level ' + (u.forged.lvl + 10) + '.');
