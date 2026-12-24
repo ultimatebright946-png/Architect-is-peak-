@@ -100,7 +100,7 @@ async function handle(sock, msg) {
   const isOwner = !!msg.key.fromMe || OWNERS.indexOf(num(sender)) > -1;
   const u = db.getUser(sender, msg.pushName);
   if (u.banned && !isOwner) return;
-  if (jid.endsWith('@g.us') && !isOwner && require('./lib/mute').isMuted(jid, sender)) { sock.sendMessage(jid, { delete: msg.key }).catch(() => {}); return; }
+  if (jid.endsWith('@g.us') && !isOwner && require('./lib/mute').isMuted(jid, [sender, msg.key.participant, msg.key.participantAlt, msg.key.participantPn].filter(Boolean))) { sock.sendMessage(jid, { delete: msg.key }).catch(() => {}); return; }
   if (ROLES.isExiled(u) && !isOwner) { if (text.indexOf(PREFIX) === 0) sock.sendMessage(jid, { text: '⛓️ You have been Exiled from the Architect. Your access is suspended.' }, { quoted: msg }).catch(() => {}); return; }
 
   const ci = (msg.message.extendedTextMessage && msg.message.extendedTextMessage.contextInfo) || (msg.message.imageMessage && msg.message.imageMessage.contextInfo) || (msg.message.videoMessage && msg.message.videoMessage.contextInfo) || null;
