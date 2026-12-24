@@ -16,13 +16,12 @@ test('silent, react and multi-bubble answers follow the protocol', async () => {
   r = mk(); reply = 'REACT 🔥'; r.c.onMessage(ev({ addressed: true })); await wait(100); assert.deepEqual(r.out.reacts, ['🔥']);
   r = mk(); reply = 'one\n---\ntwo\n---\nthree\n---\nfour'; r.c.onMessage(ev({ addressed: true })); await wait(100); assert.equal(r.out.said.length, 3);
 });
-test('plain group chatter is ignored, but the same person is followed up right after an answer', async () => {
-  // the bot joins plain chatter 25% of the time (rand() > 0.25 means stay quiet); pin the coin so this test is not random
-  reply = 'Hm.'; const { c, out } = mk({ rand: () => 0.99 });
-  c.onMessage(ev({ text: 'lol nice', person: 'p9' })); await wait(80); assert.equal(out.said.length, 0);
-  c.onMessage(ev({ addressed: true })); await wait(100); assert.equal(out.said.length, 1);
-  reply = 'Still weak.'; c.onMessage(ev({ text: 'why though' })); await wait(100); assert.equal(out.said.length, 2);
-  c.onMessage(ev({ text: 'hey @someone', mentionedOthers: true })); await wait(100); assert.equal(out.said.length, 2);
+test('plain group chatter gets a reply, the same person is followed up right after an answer, and talk aimed at others is left alone', async () => {
+  reply = 'Hm.'; const { c, out } = mk();
+  c.onMessage(ev({ text: 'lol nice', person: 'p9' })); await wait(80); assert.equal(out.said.length, 1);
+  c.onMessage(ev({ addressed: true })); await wait(100); assert.equal(out.said.length, 2);
+  reply = 'Still weak.'; c.onMessage(ev({ text: 'why though' })); await wait(100); assert.equal(out.said.length, 3);
+  c.onMessage(ev({ text: 'hey @someone', mentionedOthers: true })); await wait(100); assert.equal(out.said.length, 3);
 });
 test('DMs always get an answer, it never repeats itself, and a locked bot stays quiet', async () => {
   reply = 'Same line again.'; let r = mk(); r.c.onMessage(ev({ kind: 'dm', chatId: 'd@s.whatsapp.net' })); await wait(80); r.c.onMessage(ev({ kind: 'dm', chatId: 'd@s.whatsapp.net', text: 'again' })); await wait(120);
