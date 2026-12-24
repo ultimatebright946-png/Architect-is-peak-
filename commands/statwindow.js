@@ -37,6 +37,7 @@ function window(c) {
     '┃ ✫✧│ 🏃 AGI: ' + s.agi,
     '┃ ✫✧│ 🧠 INT: ' + s.int,
     '┃ ✫✧│ 🛡️ VIT: ' + s.vit,
+    '┃ ✫✧│ 🧱 DEF: ' + s.def,
     '┃ ✫✧│ ✨ CHA: ' + s.eva,
     '┃ ✫✧│ 🍀 LUK: ' + Math.round(s.crit),
     '┃ ✫✧│ 📍 sᴛᴀᴛ ᴘᴏɪɴᴛs: ' + H.points(u),
