@@ -21,6 +21,8 @@ require('./lib/legacy').apply();
 ['hunter', 'monarch', 'dungeon', 'extra', 'powers', 'music', 'gamble', 'loan', 'deck', 'market', 'mute'].forEach(f => require('./commands/' + f));
 // screen wraps the 'accept' command, so it must load after hunter (which registers 'accept')
 require('./commands/screen');
+// the status window replaces the older 'stats' command, so it loads last
+require('./commands/statwindow');
 
 const PREFIX = process.env.PREFIX || '.';
 const PORT = process.env.PORT || 3000;
