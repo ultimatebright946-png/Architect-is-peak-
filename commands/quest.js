@@ -94,7 +94,7 @@ reg.add(['boss'], 'QUEST', async c => {
 reg.add(['rest', 'rest spot', 'camp', 'bench'], 'QUEST', c => {
   const u = c.u, now = Date.now(), s = R.stats(u);
   if (now - u.rpg.lastRest < 120000) return c.reply('🪑 The rest spot is warm. Wait ' + fmt(120000 - (now - u.rpg.lastRest)));
-  u.rpg.lastRest = now; u.rpg.hp = s.hp; db.save(); return c.reply('🪑 You sit at the rest spot.\n' + R.masks(s.hp, s.hp) + '  fully healed.');
+  u.rpg.lastRest = now; u.rpg.hp = s.hp; u.vitals = null; db.save(); return c.reply('🪑 You sit at the rest spot.\n' + R.masks(s.hp, s.hp) + '  fully healed.');
 });
 
 reg.add(['map', 'travel', 'zones'], 'QUEST', c => {

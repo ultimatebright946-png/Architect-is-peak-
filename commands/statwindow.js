@@ -11,7 +11,7 @@ const sc = s => String(s || '').replace(/[a-z]/gi, ch => SC[ch.toLowerCase()] ||
 const grade = v => (v >= 120 ? 'S' : v >= 100 ? 'A' : v >= 80 ? 'B' : v >= 60 ? 'C' : 'D');
 
 function window(c) {
-  const u = c.u, v = H.view(u), s = H.stats(u), st = u.stand;
+  const u = c.u, v = H.view(u), s = H.stats(u), st = u.stand, vit = H.vitals(u);
   const stand = st ? [
     '┃ ✫ 🗿 ɴᴀᴍᴇ: ' + st.name,
     '┃ ✫ ✦ ᴛʏᴘᴇ: ' + st.type,
@@ -26,8 +26,8 @@ function window(c) {
     '┃ ✫ 🎖️ ʀᴀɴᴋ: ' + v.rank + ' · Lv ' + u.level,
     '┃ ✫ 🌑 ʀᴀᴄᴇ: ' + v.race,
     '┃ ✫ 🌌 ᴄʟᴀss: ' + v.cls,
-    '┃ ✫ ❤️ ʜᴘ: ' + s.maxHp + '/' + s.maxHp,
-    '┃ ✫ 🔵 ᴍᴘ: ' + (H.mon(u) ? '∞' : s.maxMp + '/' + s.maxMp),
+    '┃ ✫ ❤️ ʜᴘ: ' + vit.hp + '/' + vit.maxHp,
+    '┃ ✫ 🔵 ᴍᴘ: ' + (H.mon(u) ? '∞' : vit.mp + '/' + vit.maxMp),
     '┃ ✫ ✨ xᴘ: ' + u.xp + '/' + u.xpNeeded,
     '┃ ✫ 🪙 ɢᴏʟᴅ: ' + (u.coins || 0),
     '╰━━━━━━━━━━━━┈⊷',

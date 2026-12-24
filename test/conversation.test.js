@@ -17,7 +17,8 @@ test('silent, react and multi-bubble answers follow the protocol', async () => {
   r = mk(); reply = 'one\n---\ntwo\n---\nthree\n---\nfour'; r.c.onMessage(ev({ addressed: true })); await wait(100); assert.equal(r.out.said.length, 3);
 });
 test('plain group chatter is ignored, but the same person is followed up right after an answer', async () => {
-  reply = 'Hm.'; const { c, out } = mk();
+  // the bot joins plain chatter 25% of the time (rand() > 0.25 means stay quiet); pin the coin so this test is not random
+  reply = 'Hm.'; const { c, out } = mk({ rand: () => 0.99 });
   c.onMessage(ev({ text: 'lol nice', person: 'p9' })); await wait(80); assert.equal(out.said.length, 0);
   c.onMessage(ev({ addressed: true })); await wait(100); assert.equal(out.said.length, 1);
   reply = 'Still weak.'; c.onMessage(ev({ text: 'why though' })); await wait(100); assert.equal(out.said.length, 2);
