@@ -160,6 +160,7 @@ add(['lottery', 'lotto'], c => {
 // ---------- info ----------
 reg.add(['gamblegc', 'casino'], 'GAMBLE', async c => {
   await G.ensure(c.sock);
-  return c.reply('🎰 *OFFICIAL GAMBLE GROUP*\n' + (G.isOfficial(c.jid) ? '✅ You are in it. Games are open here.' : G.denied()) + '\n\nGames: slots, coinflip, gdice, roulette, wheel, crash, horserace, scratch, blackjack, highlow, poker, lottery (see ' + P + 'menu gambling)');
-}, 'Where gambling is allowed', { platforms: ['whatsapp'] });
+  if (!G.isOfficial(c.jid)) { const l = G.link(); return c.reply(l ? '🎰 Join the official gamble group:\n' + l : G.denied()); }
+  return c.reply('🎰 *OFFICIAL GAMBLE GROUP*\n✅ You are in it. Games are open here.\n\nGames: slots, coinflip, gdice, roulette, wheel, crash, horserace, scratch, blackjack, highlow, poker, lottery (see ' + P + 'menu gambling)');
+}, 'Where gambling is allowed, and the link to join', { platforms: ['whatsapp'] });
 reg.add(['gcid'], 'GAMBLE', c => (c.isGroup ? c.reply('🆔 This group id:\n' + c.jid + '\n\nTo make it the official gamble group set:\nGAMBLE_GC=' + c.jid) : c.reply('Use this inside a group.')), 'Show this group\'s id (for GAMBLE_GC)', { platforms: ['whatsapp'] });
