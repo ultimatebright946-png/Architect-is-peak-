@@ -32,5 +32,16 @@ add(['leaveguild', 'guildleave'], run('leave'), 'Leave your guild');
 add(['guildinfo', 'myguild'], c => { if (!c.full) return run('info')(c); const g = G.find(c.full); if (!g) return c.reply('❌ Guild not found.'); const p = G.pub(g, c.u); return c.reply('🏰 *' + p.name + '* [' + p.tag + '] Lv' + p.level + '\n👑 ' + (p.owner || '-') + '\n👥 ' + p.members + ' members · wins ' + (g.wins || 0)); }, 'Guild details', 'guildinfo [name]');
 add(['guildmembers'], c => { const g = G.mine(c.u); if (!g) return c.reply('❌ You are not in a guild.'); return c.reply('👥 *' + g.name + '*\n' + G.members(g).sort((a, b) => b.level - a.level).slice(0, 50).map(u => (u.id === g.owner ? '👑 ' : '• ') + u.name + ' Lv' + u.level).join('\n')); }, 'Members of your guild');
 add(['guilddonate'], c => say(c, G.deposit(c.u, c.args[0])), 'Donate Yul for guild XP', 'guilddonate <amount>');
+add(['guildinvite'], c => {
+  const t = c.target && c.target(); if (!t) return c.reply('Use: ' + P + 'guildinvite @player');
+  const r = G.invite(c.u, db.getUser(db.resolve(t)));
+  if (!r.ok) return say(c, r);
+  return c.reply('📨 ' + (r.target.name || 'Player') + ' has been invited to ' + G.mine(c.u).name + '.\n' + r.target.name + ', send ' + P + 'guildaccept to join or ' + P + 'guildreject to turn it down. The invite lasts 24 hours.', [t]);
+}, 'Master: invite a player to your guild', 'guildinvite @player');
+add(['guildaccept'], c => {
+  const r = G.acceptInvite(c.u); if (!r.ok) return say(c, r);
+  return c.reply('✅ ' + r.msg);
+}, 'Accept a guild invite', 'guildaccept');
+add(['guildreject'], c => say(c, G.rejectInvite(c.u)), 'Turn down a guild invite', 'guildreject');
 add(['guildkick'], c => { const t = c.target && c.target(); if (!t) return c.reply('Use: ' + P + 'guildkick @player'); return say(c, G.kick(c.u, db.getUser(db.resolve(t)))); }, 'Master: remove a member', 'guildkick @player');
 add(['guildtop'], c => c.reply('🏆 *TOP GUILDS*\n' + G.list().sort((a, b) => b.xp - a.xp).slice(0, 10).map((g, i) => (i + 1) + '. ' + g.name + ' Lv' + g.level + ' · ' + g.xp + ' XP').join('\n')), 'Strongest guilds');
