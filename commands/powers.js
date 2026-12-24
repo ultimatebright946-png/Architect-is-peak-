@@ -64,16 +64,7 @@ reg.add(['lore', 'sololeveling', 'sl'], 'SYSTEM', c => {
   return c.reply(box('📖', LORE[k][0].toUpperCase(), [LORE[k][1]]));
 }, 'Solo Leveling character lore', { usage: 'lore <name>' });
 
-// ---- Army war (bragging rights + a little XP) ----
-reg.add(['armywar', 'shadowwar'], 'HUNTER', c => {
-  const t = c.target && c.target(); if (!t) return c.reply('Tag a hunter: .armywar @player');
-  const o = db.getUser(db.resolve(t)); if (o.id === c.u.id) return c.reply('You cannot war with yourself.'); const h = H.of(c.u);
-  if (Date.now() < (h.warCd || 0)) return c.reply('⏳ Your army is resting (' + Math.ceil((h.warCd - Date.now()) / 60000) + ' min).');
-  const a = X.armyPower(c.u) + H.power(c.u) * 0.5, b = X.armyPower(o) + H.power(o) * 0.5; if (!a) return c.reply('🌑 You have no army. Finish your awakening, then clear dungeons and extract shadows.');
-  h.warCd = Date.now() + 600000; const win = a * (0.8 + Math.random() * 0.4) >= b * (0.8 + Math.random() * 0.4);
-  if (win) R.gainXp(c.u, 50 + Math.round(c.u.level * 2)); db.save();
-  return c.reply('「ARMY WAR」\n🌑 ' + c.u.name + ': ' + fmt(Math.round(a)) + '\n🌑 ' + o.name + ': ' + fmt(Math.round(b)) + '\n\n' + (win ? '🏆 ' + c.u.name + '\'s army wins! +XP' : '💀 ' + o.name + '\'s army holds the field.'), [t]);
-}, 'Send your shadow army against another hunter', { usage: 'armywar @player' });
+// The army war is manual now: see commands/extras2.js (armywar @player <division> <order>).
 
 // ---- which copy of the bot answered? (two copies running = two different menus) ----
 reg.add(['version', 'host', 'whoami'], 'SYSTEM', c => c.reply(box('🖥️', 'THIS COPY OF THE BOT', ['Version: v17', 'Host: ' + (process.env.RENDER ? 'Render' : process.env.VERCEL ? 'Vercel' : process.env.RAILWAY_ENVIRONMENT ? 'Railway' : 'PC/VPS') + ' (' + require('os').hostname() + ')', 'Uptime: ' + Math.floor(process.uptime() / 60) + ' min', 'If two different answers come back, TWO copies are running. Stop the older one.'])), 'Show which copy of the bot is answering', { usage: 'version' });

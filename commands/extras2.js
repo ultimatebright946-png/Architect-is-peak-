@@ -47,9 +47,38 @@ for (let n = 1; n <= 9; n++) reg.add('d' + n, 'WAR', c => {
   if (!d || !o) return c.reply(P + 'd' + n + ' <order>: ' + Object.keys(ORDERS).join(', '));
   if (k === 'support' && !get(c.u, c.args[1])) return c.reply(P + 'd' + n + ' support <d#>');
   if (k === 'support') get(c.u, c.args[1]).morale = Math.min(150, get(c.u, c.args[1]).morale + 10);
-  d.morale = Math.max(10, Math.min(150, d.morale + o[2]));
+  d.order = k; d.morale = Math.max(10, Math.min(150, d.morale + o[2]));
   return save(c, '🚩 ' + d.name + ': *' + k + '*\nDamage ' + Math.round(o[0] * d.morale / 100) + '%, defence ' + o[1] + '%, morale ' + d.morale + ', expected losses ' + o[3] + '%');
 });
+
+// ----- manual army war: you choose the division and the order; the result follows from those choices -----
+// Attack = division soldiers x the order's damage % x morale. Defence = each division's soldiers x its last order's defence %
+// (soldiers not in a division hold at the 'hold' defence). The stronger side wins. Losses come out of the shadow list.
+const defenceOf = u => Object.values(divs(u)).reduce((s, d) => s + d.count * (((ORDERS[d.order] || ORDERS.hold)[1]) / 100) * (d.morale / 100), 0)
+  + Math.max(0, total(u) - used(u)) * (ORDERS.hold[1] / 100);
+function removeSoldiers(u, n) {
+  let left = n; const h = H.of(u), loose = Math.max(0, total(u) - used(u)), fromLoose = Math.min(loose, left); left -= fromLoose;
+  for (const d of Object.values(divs(u)).sort((a, b) => b.count - a.count)) { if (left <= 0) break; const x = Math.min(d.count, left); d.count -= x; left -= x; }
+  (h.shadows || []).splice(0, n);
+}
+const WAR_ORDERS = Object.keys(ORDERS).filter(k => k !== 'support');
+reg.add(['armywar', 'shadowwar'], 'HUNTER', c => {
+  const t = c.target && c.target(), key = (c.args || []).map(a => String(a).toLowerCase()).find(a => /^d[1-9]$/.test(a)), k = (c.args || []).map(a => String(a).toLowerCase()).find(a => WAR_ORDERS.indexOf(a) > -1);
+  const d = key && get(c.u, key);
+  if (!t || !d || !k) return c.reply(P + 'armywar @player <division> <order>\n\nYour divisions:\n' + show(c.u) + '\n\nOrders: ' + WAR_ORDERS.join(', '));
+  const o = db.getUser(db.resolve(t)); if (o.id === c.u.id) return c.reply('You cannot war with yourself.');
+  const h = H.of(c.u); if (Date.now() < (h.warCd || 0)) return c.reply('⏳ Your army is resting (' + Math.ceil((h.warCd - Date.now()) / 60000) + ' min).');
+  if (!d.count) return c.reply(d.name + ' has no soldiers. Assign some with ' + P + 'dassign ' + key + ' <amount>.');
+  const attack = d.count * (ORDERS[k][0] / 100) * (d.morale / 100), defence = defenceOf(o);
+  const win = attack > defence, mine = Math.min(d.count, Math.round(d.count * ORDERS[k][3] / 100)), theirs = Math.round(total(o) * (win ? 0.1 : 0.05));
+  h.warCd = Date.now() + 600000;
+  const before = d.count;
+  d.count -= mine; removeSoldiers(c.u, mine); removeSoldiers(o, theirs); d.morale = Math.max(10, Math.min(150, d.morale + (win ? 5 : -10)));
+  if (win) require('../lib/rpg').gainXp(c.u, 50 + Math.round((c.u.level || 1) * 2));
+  db.save();
+  return c.reply('「ARMY WAR」\n🚩 ' + c.u.name + ' · ' + d.name + ' (' + key.toUpperCase() + '): *' + k + '*, ' + before + ' soldiers\n⚔️ Attack strength: ' + Math.round(attack) +
+    '\n🛡️ ' + o.name + ': ' + total(o) + ' soldiers\n🛡️ Defence strength: ' + Math.round(defence) + '\n\n' + (win ? '🏆 ' + d.name + ' breaks through. You lose ' + mine + ', they lose ' + theirs + '.' : '💀 ' + o.name + ' holds the field. You lose ' + mine + ', they lose ' + theirs + '.') + (win ? '\n+XP' : ''), [t]);
+}, 'Manual army war: pick your division and order', { usage: 'armywar @player <division> <order>' });
 
 // ----- origin, forged skills, comparisons, badge -----
 reg.add('races', 'ORIGIN', c => c.reply('🧬 *RACES*\n' + Races.LIST.map(r => r.icon + ' ' + r.name).join('\n')));
