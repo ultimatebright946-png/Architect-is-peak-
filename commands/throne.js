@@ -41,3 +41,11 @@ reg.add(['releasedungeon'], 'THRONE', staffOnly(c => {
   delete t.dungeonThrow; db.save();
   return c.reply('🚪 *' + t.name + '* has been released from the dungeon.', [c.target()]);
 }), 'Creator or Zarkiel: release a player from the dungeon', { usage: 'releasedungeon @player' });
+
+// .monarchboard: every Monarch and Ruler, ranked by power from strongest to weakest
+reg.add(['monarchboard', 'rulerboard', 'monarchleaderboard'], 'THRONE', c => {
+  const MON = require('../lib/monarchs'), H = require('../lib/hunter');
+  const rows = MON.holders().map(u => ({ u, seat: MON.seatOf(u), p: H.power(u) })).sort((a, b) => b.p - a.p);
+  if (!rows.length) return c.reply('No Monarchs or Rulers have been appointed yet.');
+  return c.reply('👑 *MONARCH & RULER RANKINGS* (strongest to weakest)\n\n' + rows.map((r, i) => (i + 1) + '. ' + r.u.name + ' · ' + r.seat.title + ' · power ' + r.p).join('\n'));
+}, 'Monarchs and Rulers ranked by power, strongest first', { usage: 'monarchboard' });
