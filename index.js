@@ -24,6 +24,7 @@ require('./commands/screen');
 // the status window replaces the older 'stats' command, so it loads last
 require('./commands/statwindow');
 require('./commands/armywar');
+require('./commands/throne');
 
 const PREFIX = process.env.PREFIX || '.';
 const PORT = process.env.PORT || 3000;

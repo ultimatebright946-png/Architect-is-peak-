@@ -23,7 +23,7 @@ function window(c) {
   return [
     '╭━━〔 📊 sᴛᴀᴛᴜs ᴡɪɴᴅᴏᴡ · ' + sc(u.name) + ' 〕━━┈⊷',
     '┃ ✫ 👋 ɴᴀᴍᴇ: ' + u.name,
-    '┃ ✫ 🎖️ ʀᴀɴᴋ: ' + v.rank + ' · Lv ' + u.level,
+    '┃ ✫ 🎖️ ʀᴀɴᴋ: ' + v.rank + ' · Lv ' + u.level + (H.thrown(u) ? ' · ᴅᴜɴɢᴇᴏɴ ꜰɪɢʜᴛᴇʀ' : ''),
     '┃ ✫ 🌑 ʀᴀᴄᴇ: ' + v.race,
     '┃ ✫ 🌌 ᴄʟᴀss: ' + v.cls,
     '┃ ✫ ❤️ ʜᴘ: ' + vit.hp + '/' + vit.maxHp,
