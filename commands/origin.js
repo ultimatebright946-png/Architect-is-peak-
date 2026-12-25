@@ -27,7 +27,7 @@ const ACH = [
 function unlock(u) { u.achievements = u.achievements || {}; const got = ACH.filter(a => !u.achievements[a[0]] && a[2](u) >= a[3]); got.forEach(a => { u.achievements[a[0]] = Date.now(); u.coins += 500; }); if (got.length) db.save(); return got.map(a => '🏆 Unlocked *' + a[0] + '* (+500 gold)'); }
 function give(c, name, type, abilities) {
   if (c.u.stand) return c.reply('You already have *' + c.u.stand.name + '*. A stand is forever.');
-  c.u.stand = { name, type, abilities, stats: roll() }; db.save();
+  c.u.stand = { name, type, abilities, stats: roll(), level: 0 }; db.save();
   return c.reply(card(c.u.stand) + '\n\n' + unlock(c.u).join('\n'));
 }
 reg.add('standawaken', 'STANDS', c => { if (!c.full) return c.reply('Choose once, forever:\n' + JOJO.map(s => '• ' + s[0]).join('\n') + '\n\n' + P + 'standawaken <name>\nOr ' + P + 'standcreate'); const s = JOJO.find(x => x[0].toLowerCase() === c.full.trim().toLowerCase()); return s ? give(c, s[0], s[1], s[2]) : c.reply('No such stand. Send ' + P + 'standawaken for the list.'); });

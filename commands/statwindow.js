@@ -19,6 +19,7 @@ function window(c) {
     '┃ ✫ ✦ sᴘᴇᴇᴅ: ' + grade((st.stats || {}).Speed || 0),
     '┃ ✫ ✦ ᴅᴜʀᴀʙɪʟɪᴛʏ: ' + grade((st.stats || {}).Durability || 0),
     '┃ ✫ ✦ sᴋɪʟʟ: ' + (st.abilities || []).slice(0, 2).join(' / '),
+    '┃ ✫ ✦ ʟᴇᴠᴇʟ: ' + (st.level || 0),
   ] : ['┃ ✫ 🗿 ɴᴀᴍᴇ: No stand yet. Send .standawaken or .standcreate'];
   return [
     '╭━━〔 📊 sᴛᴀᴛᴜs ᴡɪɴᴅᴏᴡ · ' + sc(u.name) + ' 〕━━┈⊷',
