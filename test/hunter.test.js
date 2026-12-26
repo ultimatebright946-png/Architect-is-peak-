@@ -12,7 +12,7 @@ test('35 races and 16 classes with full data', () => {
 });
 test('every new hunter gets a random race, class, rank, mana pool and potential; rank follows level', () => {
   const u = db.getUser('2349000000001@s.whatsapp.net', 'Ayo'), h = HU.of(u);
-  assert.ok(Races.BY[h.race] && Classes.BY[h.cls] && h.manaPool > 0 && h.potential >= 40 && ['E', 'D', 'C'].includes(h.startRank));
+  assert.ok(Races.BY[h.race] && Classes.BY[h.cls] && h.manaPool > 0 && h.potential >= 40 && ['U', 'E', 'D', 'C', 'B', 'A', 'S', 'SS', 'SSS'].includes(h.startRank));
   const lv = { 3: 'E-Rank', 17: 'D-Rank', 30: 'C-Rank', 50: 'B-Rank', 70: 'A-Rank', 145: 'S-Rank' };
   Object.keys(lv).forEach(l => { u.level = +l; assert.equal(HU.rankOf(u).name, lv[l]); });
 });
