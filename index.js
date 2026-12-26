@@ -25,6 +25,7 @@ require('./commands/screen');
 require('./commands/statwindow');
 require('./commands/armywar');
 require('./commands/throne');
+require('./commands/restore');
 
 const PREFIX = process.env.PREFIX || '.';
 const PORT = process.env.PORT || 3000;
